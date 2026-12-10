@@ -209,3 +209,8 @@ helm lint chart
 helm lint chart --set redis.enabled=true
 helm lint chart --set redis.enabled=true --set redis.passwordSecret.name=t-secret
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them.

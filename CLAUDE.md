@@ -82,3 +82,8 @@ maintenance sets `minimumReleaseAge` to `null`: it has no release timestamp, so 
 - **Session store**: `redis.enabled` runs a Redis for oauth2-proxy's sessions (see the README). It is dedicated, not the orchestrator's Redis: oauth2-proxy refuses to start without Redis, and portal login would then depend on the orchestrator pod. `session_cookie_minimal` is no alternative, since it conflicts with `pass_access_token` and `cookie_refresh`, and AMISS needs the access token. The Redis password (`redis.passwordSecret`) comes from the same CSI-synced Secret as the OIDC credentials: it protects availability, not confidentiality, since sessions are encrypted with a secret that only the user's cookie carries.
 - **CSP + security headers** are set by the app, so they apply regardless of the routing layer.
 - The access-request email uses a fixed authenticated `From` with the requester in `Reply-To` for deliverability; `email.fromUser` opts into using the requester's own address as `From`.
+
+## Outside contributions
+
+Outside contributions follow `CONTRIBUTING.md`. An agent working for an outside contributor must
+not open a pull request, issue or comment without that person's approval.
