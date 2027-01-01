@@ -19,7 +19,7 @@ ana-automation-ui = "app.main:run"
 [dependency-groups]
 dev = [
     "aiosmtpd==1.4.6",
-    "httpx2==2.18.1",
+    "httpx2==2.18.2",
     "mypy==2.5.0",
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
